@@ -35,6 +35,7 @@ all:
         mp0: "/mnt/data/media,mp=/media,backup=0"
         dev0: "/dev/dri/card0,gid=44"
         dev1: "/dev/dri/renderD128,gid=104"
+        dev2: "/dev/net/tun"
 
     prowlarr:
       vmid: 103
