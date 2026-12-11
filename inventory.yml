@@ -135,7 +135,7 @@ all:
       mac: "bc:24:11:f7:3c:22"
       cores: 2
       memory: 512
-      disk: 7
+      disk: 9
 
     immich:
       vmid: 114
