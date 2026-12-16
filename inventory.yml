@@ -29,7 +29,7 @@ all:
       mac: "bc:24:11:0c:8e:1d"
       unprivileged: false
       cores: 4
-      memory: 2048
+      memory: 4096
       disk: 20
       mounts:
         mp0: "/mnt/data/media,mp=/media,backup=0"
